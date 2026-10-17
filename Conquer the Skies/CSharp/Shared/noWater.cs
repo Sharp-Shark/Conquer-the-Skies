@@ -896,9 +896,11 @@ namespace NoWater
 
             if (__instance.item.Prefab.Identifier == "slipsuit".ToIdentifier()) { return; }
 
-            if (dir.Y * __instance.Force <= 0 || character.IsKeyDown(InputType.Crouch)) { return; }
+            if (dir.Y * __instance.Force > 0 && !character.IsKeyDown(InputType.Crouch))
+            {
+                character.AnimController.onGround = false;
+            }
 
-            character.AnimController.onGround = false;
             character.AnimController.Collider.LinearVelocity += character.AnimController.Collider.LinearVelocity * -0.02f; // friction
             character.AnimController.Collider.ApplyForce(GameMain.World.Gravity * -1);
         }

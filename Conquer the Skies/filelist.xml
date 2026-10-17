@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<contentpackage name="Conquer the Skies" modversion="1.0.36" corepackage="False" steamworkshopid="3589292349" gameversion="1.13.4.0">
+<contentpackage name="Conquer the Skies" modversion="1.0.37" corepackage="False" steamworkshopid="3589292349" gameversion="1.13.4.0">
   <BackgroundCreaturePrefabs file="%ModDir%/Biomes/BackgroundCreaturePrefabs.xml" />
   <LevelGenerationParameters file="%ModDir%/Biomes/Biomes.xml" />
   <LevelGenerationParameters file="%ModDir%/Biomes/Open Skies/OpenSkies.xml" />
@@ -25,8 +25,9 @@
   <Submarine file="%ModDir%/Submarines/HMS Jetbox.sub" />
   <Submarine file="%ModDir%/Submarines/Hussar.sub" />
   <Submarine file="%ModDir%/Submarines/HMS Carriage.sub" />
-  <Submarine file="%ModDir%/Submarines/HMS Bloatfish.sub" />
   <Submarine file="%ModDir%/Submarines/HMS Hidenburg.sub" />
   <Submarine file="%ModDir%/Submarines/HMS Parabolic.sub" />
+  <Submarine file="%ModDir%/Submarines/HMS Bloatfish.sub" />
+  <Submarine file="%ModDir%/Submarines/HMS Barbel.sub" />
   <Submarine file="%ModDir%/Submarines/HMS Arrowslit.sub" />
 </contentpackage>
