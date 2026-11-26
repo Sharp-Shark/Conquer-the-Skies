@@ -370,7 +370,7 @@ namespace NoWater
 				
 				float length = __instance.DisplayRadius - (turretOrigin - steeringOrigin).Length();
 				
-				float angle = component.Rotation; // for DLC use "BarrelRotation" instead of "Rotation"
+				float angle = component.BarrelRotation; // for DLC use "BarrelRotation" instead of "Rotation"
 				Vector2 turretPos = new Vector2((float) Math.Cos(angle), (float) Math.Sin(angle)) * length * 0.9f;
 				turretPos += turretOrigin;
 				
