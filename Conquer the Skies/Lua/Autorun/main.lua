@@ -5,7 +5,7 @@ if CTS == nil then CTS = {} end
 CTS.path = table.pack(...)[1]
 
 -- Get access to the C#
---CTS.NoWaterClass = LuaUserData.RegisterType('NoWater.NoWaterMod') -- C# does this instead post DLC update
+CTS.NoWaterClass = LuaUserData.CreateStatic('NoWater.NoWaterMod')
 
 -- Load utilities/dependencies
 json = dofile(CTS.path .. "/Lua/json.lua")

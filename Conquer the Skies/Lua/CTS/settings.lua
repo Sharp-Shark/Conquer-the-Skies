@@ -6,8 +6,8 @@ CTS.saving.savePath = CTS.saving.folderPath .. 'Conquer the Skies.json'
 
 -- Which keys should have their values saved
 CTS.saving.keys = {
-	'NoWaterClass.Type.OutsideHasAir',
-	'NoWaterClass.Type.FlyingMonsters',
+	'NoWaterClass.OutsideHasAir',
+	'NoWaterClass.FlyingMonsters',
 }
 
 -- Get any value from the table CTS
